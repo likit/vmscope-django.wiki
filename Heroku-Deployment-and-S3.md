@@ -13,3 +13,5 @@ Don't forget to unblock public access of the bucket.
 * STATIC_URL = f'https://{AWS_S3_CUSTOM_DOMAIN}/{AWS_LOCATION}/'
 * STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
 * DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+
+STATICFILES_DIRS = (os.path.join(BASE_DIR, 'static'),)
