@@ -2,7 +2,7 @@
 
 ### In permission tab:
 
-<CORSConfiguration>
+`<CORSConfiguration>
  <CORSRule>
    <AllowedOrigin>https://vmscope.herokuapp.com</AllowedOrigin>
    <AllowedMethod>GET</AllowedMethod>
@@ -12,4 +12,4 @@
   <ExposeHeader>x-amz-request-id</ExposeHeader>
   <ExposeHeader>x-amz-id-2</ExposeHeader>
  </CORSRule>
-</CORSConfiguration>
+</CORSConfiguration>`
