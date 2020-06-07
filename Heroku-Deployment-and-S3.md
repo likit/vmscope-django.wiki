@@ -15,3 +15,5 @@ Don't forget to unblock public access of the bucket.
 * DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
 
 STATICFILES_DIRS = (os.path.join(BASE_DIR, 'static'),)
+
+__Note that static files are cached up to 24 hours. Any change will not take effect until the file is recached.__
